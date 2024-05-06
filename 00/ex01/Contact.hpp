@@ -10,6 +10,7 @@ class Contact
 	std::string darkest_secret;
 
 	int	check_contect(void);
+	int	check_cin_bit(void);
 	int	check_white_space(std::string check_string);
 
 	public:

@@ -55,7 +55,7 @@ int	PhoneBook::search(void)
 	{
 		if (!(std::cin >> search_index))
 		{
-			if (std::cin.eof())
+			if (std::cin.eof() || std::cin.bad())
 				return (0);
 			std::cin.clear();
 			std::cin.ignore();
