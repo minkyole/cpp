@@ -14,7 +14,7 @@ DiamondTrap::DiamondTrap(std::string name): ClapTrap(name), FragTrap(name), Scav
 	this->attack_damage = 30;
 }
 
-DiamondTrap::DiamondTrap(const DiamondTrap& diamondTrap)
+DiamondTrap::DiamondTrap(const DiamondTrap& diamondTrap): ClapTrap(diamondTrap), FragTrap(diamondTrap), ScavTrap(diamondTrap)
 {
 	std::cout << "DiamondTrap Copy constructor called\n";
 	*this = diamondTrap;
@@ -22,11 +22,15 @@ DiamondTrap::DiamondTrap(const DiamondTrap& diamondTrap)
 
 DiamondTrap&	DiamondTrap::operator=(const DiamondTrap& diamondTrap)
 {
+	std::cout << "DiamondTrap Copy assignment operator called\n";
+	if (this == &diamondTrap) 
+	{
+        return *this;
+    }
 	this->name = diamondTrap.name;
 	this->attack_damage = diamondTrap.attack_damage;
 	this->energy_points = diamondTrap.energy_points;
 	this->hit_points = diamondTrap.hit_points;
-	std::cout << "DiamondTrap Copy assignment operator called\n";
 	return (*this);
 }
 

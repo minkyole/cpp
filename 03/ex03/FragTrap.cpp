@@ -23,7 +23,7 @@ FragTrap::~FragTrap(void)
 	std::cout << "FragTrap Destructor called\n";
 }
 
-FragTrap::FragTrap(const FragTrap& fragTrap)
+FragTrap::FragTrap(const FragTrap& fragTrap): ClapTrap(name)
 {
 	std::cout << "FragTrap Copy constructor called\n";
 	*this = fragTrap;
@@ -32,6 +32,10 @@ FragTrap::FragTrap(const FragTrap& fragTrap)
 FragTrap&	FragTrap::operator=(const FragTrap& fragTrap)
 {
 	std::cout << "FragTrap Copy assignment operator called\n";
+	if (this == &fragTrap) 
+	{
+        return *this;
+    }
 	this->name = fragTrap.name;
 	this->attack_damage = fragTrap.attack_damage;
 	this->energy_points = fragTrap.energy_points;

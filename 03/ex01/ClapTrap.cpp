@@ -32,6 +32,10 @@ ClapTrap::ClapTrap(const ClapTrap& clapTrap)
 ClapTrap&	ClapTrap::operator=(const ClapTrap& clapTrap)
 {
 	std::cout << "ClapTrap Copy assignment operator called\n";
+	if (this == &clapTrap) 
+	{
+        return *this;
+    }
 	this->name = clapTrap.name;
 	this->attack_damage = clapTrap.attack_damage;
 	this->energy_points = clapTrap.energy_points;

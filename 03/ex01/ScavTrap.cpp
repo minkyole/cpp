@@ -23,7 +23,7 @@ ScavTrap::~ScavTrap(void)
 	std::cout << "ScavTrap Destructor called\n";
 }
 
-ScavTrap::ScavTrap(const ScavTrap& scavTrap)
+ScavTrap::ScavTrap(const ScavTrap& scavTrap): ClapTrap(scavTrap)
 {
 	std::cout << "ScavTrap Copy constructor called\n";
 	*this = scavTrap;
@@ -32,6 +32,10 @@ ScavTrap::ScavTrap(const ScavTrap& scavTrap)
 ScavTrap&	ScavTrap::operator=(const ScavTrap& scavTrap)
 {
 	std::cout << "ScavTrap Copy assignment operator called\n";
+	if (this == &scavTrap) 
+	{
+        return *this;
+    }
 	this->name = scavTrap.name;
 	this->attack_damage = scavTrap.attack_damage;
 	this->energy_points = scavTrap.energy_points;
