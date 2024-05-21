@@ -56,11 +56,13 @@ void	ClapTrap::attack(const std::string& target)
 
 void	ClapTrap::takeDamage(unsigned int amount)
 {
-	this->hit_points -= amount;
-	if (this->hit_points <= 0)
+	if (this->hit_points - amount <= 0)
 	{
+		this->hit_points = 0;
 		std::cout << "ClapTrap " << this->name << " is destroy\n";
+		return ;
 	}
+	this->hit_points -= amount;
 	std::cout << "ClapTrap " << this->name << " " << amount << " points take damaged current hit_points " << this->hit_points << '\n';
 }
 

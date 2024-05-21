@@ -1,5 +1,5 @@
-#ifndef DIAMOND_HPP
-# define DIAMOND_HPP
+#ifndef DIAMONDTRAP_HPP
+# define DIAMONDTRAP_HPP
 # include "FragTrap.hpp"
 # include "ScavTrap.hpp"
 

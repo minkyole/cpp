@@ -23,7 +23,7 @@ FragTrap::~FragTrap(void)
 	std::cout << "FragTrap Destructor called\n";
 }
 
-FragTrap::FragTrap(const FragTrap& fragTrap): ClapTrap(name)
+FragTrap::FragTrap(const FragTrap& fragTrap): ClapTrap(fragTrap)
 {
 	std::cout << "FragTrap Copy constructor called\n";
 	*this = fragTrap;
