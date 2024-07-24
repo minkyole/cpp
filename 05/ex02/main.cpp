@@ -1,43 +1,43 @@
-#include "Dog.hpp"
-#include "Cat.hpp"
-#include "WrongCat.hpp"
-
-// void leaks(void)
-// {
-// 	system("leaks Ex02");
-// }
+#include "Bureaucrat.hpp"
+#include "Form.hpp"
 
 int main()
 {
-	// atexit(leaks);
-	const Animal* j = new Dog();
-	const Animal* i = new Cat();
-
-	delete j;//should not create a leak
-	delete i;
-
-	std::cout << "---------------------------------------\n\n\n";
-	Animal* animals[10];
-	for (int i = 0; i < 10; i++)
-	{
-		if (i % 2 == 0)
-			animals[i] = new Cat;
-		else
-			animals[i] = new Dog;
-		animals[i]->makeSound();
+	try {
+		Form lower_form("Lower", 151, 151);
+	} catch (const std::exception &e) {
+		std::cerr << e.what() << "\n";
 	}
-	std::cout << "---------------------------------------\n\n\n";
-	for (int i = 0; i < 10; i++)
-		delete animals[i];
-	std::cout << "---------------------------------------\n\n\n";
 
-	Dog dog;
-	Dog dog2;
-	dog.think("I want to go for a walk");
-	dog2 = dog;
-	dog2.showThink();
-	dog.think("sleep");
-	dog2.showThink();
-	dog.showThink();
-	return 0;
+	std::cout << "\n";
+
+	try {
+		Form upper_form("Upper", 0, 0);
+	} catch (const std::exception &e) {
+		std::cerr << e.what() << "\n";
+	}
+
+	std::cout << "\n";
+
+	try {
+		Form nomal_form("nomal_form", 150, 150);
+		Bureaucrat employee("employee", 150);
+		std::cout << nomal_form;
+		employee.signForm(nomal_form);
+		std::cout << nomal_form;
+	} catch (const std::exception &e) {
+		std::cerr << e.what() << "\n";
+	}
+
+	std::cout << "\n";
+
+	try {
+		Form boss_form("boss_form", 1, 1);
+		Bureaucrat employee("employee", 150);
+		std::cout << boss_form;
+		employee.signForm(boss_form);
+		std::cout << boss_form;
+	} catch (const std::exception &e) {
+		std::cerr << e.what() << "\n";
+	}
 }

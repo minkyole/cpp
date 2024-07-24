@@ -1,19 +1,11 @@
 CPP = c++
 CPPFLAGS = -Wall -Wextra -Werror -std=c++98
-NAME = Ex02
-SRCS =  Animal.cpp \
-        Cat.cpp \
-        Dog.cpp \
-        main.cpp \
-        WrongCat.cpp \
-        WrongAnimal.cpp \
-        Brain.cpp
-HEADER = Animal.hpp \
-        Cat.hpp \
-        Dog.hpp \
-        WrongAnimal.hpp \
-        WrongCat.hpp \
-        Brain.hpp
+NAME = Ex01
+SRCS =  main.cpp \
+        Bureaucrat.cpp \
+		Form.cpp
+HEADER =	Bureaucrat.hpp \
+			Form.hpp
 OBJS = $(SRCS:.cpp=.o)
 
 .PHONY: all clean fclean re
