@@ -5,7 +5,7 @@
 
 class Bureaucrat;
 
-class Form {
+class AForm {
 public:
 	class GradeTooHighException : public std::exception {
 	public:
@@ -22,9 +22,9 @@ public:
 		virtual const char* what() const throw();
 	};
 
-	Form(void);
-	~Form(void);
-	Form(std::string name, int sign_grade, int execute_grade);
+	AForm(void);
+	~AForm(void);
+	AForm(std::string name, int sign_grade, int execute_grade);
 	const std::string&	getName() const;
 	const bool&			getSignStatus() const;
 	const int&			getSignGrade() const;
@@ -36,10 +36,10 @@ private:
 	const int	sign_grade;
 	const int	execute_grade;
 	bool sign_status;
-	Form(const Form& form);
-	Form& operator=(const Form& form);
+	AForm(const Form& aform);
+	AForm& operator=(const Form& aform);
 };
 
-std::ostream& operator<<(std::ostream& os, const Form& form);
+std::ostream& operator<<(std::ostream& os, const AForm& aform);
 
 #endif
