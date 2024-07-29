@@ -1,11 +1,19 @@
 CPP = c++
 CPPFLAGS = -Wall -Wextra -Werror -std=c++98
-NAME = Ex01
+NAME = Ex02
 SRCS =  main.cpp \
         Bureaucrat.cpp \
-		Form.cpp
+		AForm.cpp \
+		RobotomyRequestForm.cpp \
+		ShrubberyCreationForm.cpp \
+		PresidentialPardonForm.cpp
+
 HEADER =	Bureaucrat.hpp \
-			Form.hpp
+			AForm.hpp \
+			RobotomyRequestForm.hpp \
+			ShrubberyCreationForm.hpp \
+			PresidentialPardonForm.hpp
+
 OBJS = $(SRCS:.cpp=.o)
 
 .PHONY: all clean fclean re

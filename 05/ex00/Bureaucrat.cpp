@@ -43,9 +43,9 @@ const int&			Bureaucrat::getGrade() const
 
 void	Bureaucrat::incrementGrade()
 {
-	this->grade--;
-	if (this->grade < 1)
+	if (this->grade <= 1)
 		throw Bureaucrat::GradeTooHighException(); 
+	this->grade--;
 }
 
 void	Bureaucrat::decrementGrade()

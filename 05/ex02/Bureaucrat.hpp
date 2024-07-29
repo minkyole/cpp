@@ -1,9 +1,9 @@
 #ifndef BUREAUCRAT_HPP
 # define BUREAUCRAT_HPP
 # include <iostream>
-# include "Form.hpp"
+# include "AForm.hpp"
 
-class Form;
+class AForm;
 
 class Bureaucrat {
 public:
@@ -29,7 +29,8 @@ public:
 	const int&			getGrade() const;
 	void				incrementGrade();
 	void				decrementGrade();
-	void				signForm(Form& form);
+	void				signForm(AForm& aform);
+	void				executeForm(AForm& aform);
 
 private:
 	const std::string name;

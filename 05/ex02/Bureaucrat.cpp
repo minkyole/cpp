@@ -55,14 +55,25 @@ void	Bureaucrat::decrementGrade()
 		throw Bureaucrat::GradeTooLowException();
 }
 
-void	Bureaucrat::signForm(Form& form)
+void	Bureaucrat::signForm(AForm& aform)
 {
 	try {
-		form.beSigned(*this);
-		std::cout << this->getName() << " signed " << form.getName() << "\n";
+		aform.beSigned(*this);
+		std::cout << this->getName() << " signed " << aform.getName() << "\n";
 	}
 	catch(const std::exception& e) {
-		std::cerr << this->getName() << " couldn't sign " << form.getName() << " because " << e.what() << "\n";
+		std::cerr << this->getName() << " couldn't sign " << aform.getName() << " because " << e.what() << "\n";
+	}
+}
+
+void	Bureaucrat::executeForm(AForm& aform)
+{
+	try {
+		aform.execute(*this);
+		std::cout << this->getName() << " executed " << aform.getName() << "\n";
+	}
+	catch(const std::exception& e) {
+		std::cerr << this->getName() << " couldn't execute " << aform.getName() << " because " << e.what() << "\n";
 	}
 }
 

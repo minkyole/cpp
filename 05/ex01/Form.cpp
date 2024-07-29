@@ -9,9 +9,9 @@ Form::Form(std::string name, int sign_grade, int execute_grade) : name(name), si
 {
 	std::cout << "Form class call value constructor\n";
 	if (sign_grade < 1 || execute_grade < 1)
-		throw Bureaucrat::GradeTooHighException();
+		throw Form::GradeTooHighException();
 	else if (sign_grade > 150 || execute_grade > 150)
-		throw Bureaucrat::GradeTooLowException();
+		throw Form::GradeTooLowException();
 }
 
 Form::~Form(void)
