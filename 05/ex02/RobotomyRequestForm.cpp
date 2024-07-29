@@ -19,7 +19,7 @@ RobotomyRequestForm::RobotomyRequestForm(std::string target): AForm("RobotomyReq
 	std::srand(std::time(NULL));
 }
 
-RobotomyRequestForm::RobotomyRequestForm(const RobotomyRequestForm& robotomy_request_form)
+RobotomyRequestForm::RobotomyRequestForm(const RobotomyRequestForm& robotomy_request_form): AForm("RobotomyRequest", 72, 45)
 {
 	(void) robotomy_request_form;
 	throw AForm::CopyException();	

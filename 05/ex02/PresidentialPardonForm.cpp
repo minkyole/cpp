@@ -18,7 +18,7 @@ PresidentialPardonForm::PresidentialPardonForm(std::string target): AForm("Presi
 
 }
 
-PresidentialPardonForm::PresidentialPardonForm(const PresidentialPardonForm& presidential_pardon_form)
+PresidentialPardonForm::PresidentialPardonForm(const PresidentialPardonForm& presidential_pardon_form): AForm("PresidentialPardon", 25, 5)
 {
 	(void) presidential_pardon_form;
 	throw AForm::CopyException();	

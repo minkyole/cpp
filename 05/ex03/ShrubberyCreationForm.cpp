@@ -18,7 +18,7 @@ ShrubberyCreationForm::ShrubberyCreationForm(std::string target): AForm("Shrubbe
 
 }
 
-ShrubberyCreationForm::ShrubberyCreationForm(const ShrubberyCreationForm& shrubbery_creation_form)
+ShrubberyCreationForm::ShrubberyCreationForm(const ShrubberyCreationForm& shrubbery_creation_form): AForm("ShrubberyCreation", 145, 137)
 {
 	(void) shrubbery_creation_form;
 	throw AForm::CopyException();	
