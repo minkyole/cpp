@@ -13,7 +13,7 @@ public:
 	void	makeSound(void) const;
 	void	think(std::string idea);
 	void	showThink();
-
+	Brain	*getBrain();
 
 private:
 	Brain	*brain;

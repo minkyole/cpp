@@ -2,42 +2,23 @@
 #include "Cat.hpp"
 #include "WrongCat.hpp"
 
-void leaks(void)
-{
-	system("leaks Ex01");
-}
-
 int main()
 {
-	atexit(leaks);
-	const Animal* j = new Dog();
-	const Animal* i = new Cat();
+	Animal* animal[6];
 
-	delete j;//should not create a leak
-	delete i;
-
-	std::cout << "---------------------------------------\n\n\n";
-	Animal* animals[10];
-	for (int i = 0; i < 10; i++)
+	for (int i = 0; i < 6; i++)
 	{
-		if (i % 2 == 0)
-			animals[i] = new Cat;
-		else
-			animals[i] = new Dog;
-		animals[i]->makeSound();
+		if (i >= 0 && i <= 2)
+			animal[i] = new Dog();
+		if (i >= 3 && i <= 5)
+			animal[i] = new Cat();
 	}
-	std::cout << "---------------------------------------\n\n\n";
-	for (int i = 0; i < 10; i++)
-		delete animals[i];
-	std::cout << "---------------------------------------\n\n\n";
-
-	Dog dog;
-	Dog dog2;
-	dog.think("I want to go for a walk");
-	dog2 = dog;
-	dog2.showThink();
-	dog.think("sleep");
-	dog2.showThink();
-	dog.showThink();
-	return 0;
+	for (int i = 0; i < 6; i++)
+	{
+		delete animal[i];
+	}
+	Cat cat1;
+	Cat cat2(cat1);
+	cat1.getBrain() -> getAddress();
+	cat2.getBrain() -> getAddress();
 }

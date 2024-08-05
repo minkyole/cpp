@@ -2,14 +2,14 @@
 #include "Cat.hpp"
 #include "WrongCat.hpp"
 
-void leaks(void)
-{
-	system("leaks Ex02");
-}
+// void leaks(void)
+// {
+// 	system("leaks Ex02");
+// }
 
 int main()
 {
-	atexit(leaks);
+	// atexit(leaks);
 	const Animal* j = new Dog();
 	const Animal* i = new Cat();
 

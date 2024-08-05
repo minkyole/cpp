@@ -5,7 +5,7 @@ Dog::Dog(void): Animal()
 	std::cout << "Dog class call default constructor\n";
 	this->type = "Dog";
 	this->think_idx = 0;
-	brain = new Brain;
+	brain = new Brain();
 }
 
 Dog::~Dog(void)
@@ -16,6 +16,7 @@ Dog::~Dog(void)
 
 Dog::Dog(const Dog& dog): Animal(dog)
 {
+	this->brain = new Brain();
 	std::cout << "Dog class call copy constructor\n";
 	*this = dog;
 }

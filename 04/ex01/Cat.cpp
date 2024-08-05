@@ -5,7 +5,7 @@ Cat::Cat(void): Animal()
 	std::cout << "Cat class call default constructor\n";
 	this->type = "Cat";
 	this->think_idx = 0;
-	brain = new Brain;
+	brain = new Brain();
 }
 
 Cat::~Cat(void)
@@ -17,6 +17,7 @@ Cat::~Cat(void)
 Cat::Cat(const Cat& cat): Animal(cat)
 {
 	std::cout << "Cat class call copy constructor\n";
+	this->brain = new Brain();
 	*this = cat;
 }
 
@@ -53,4 +54,9 @@ void	Cat::showThink(void)
 void	Cat::makeSound(void) const
 {
 	std::cout << this->type << ": meow\n";
+}
+
+Brain	*Cat::getBrain(void)
+{
+	return (brain);
 }

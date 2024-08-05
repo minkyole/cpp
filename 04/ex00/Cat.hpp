@@ -10,7 +10,6 @@ public:
 	Cat(const Cat& cat);
 	Cat&	operator=(const Cat& cat);
 	void	makeSound(void) const;
-	//ddd
 };
 
 #endif

@@ -35,3 +35,8 @@ Brain&	Brain::operator=(const Brain& brain)
 		this->setIdeas(brain.getIdeas(i), i);
 	return (*this);
 }
+
+void	Brain::getAddress()
+{
+	std::cout << &ideas[0] << std::endl;
+}
