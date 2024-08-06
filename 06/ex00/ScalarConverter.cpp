@@ -72,7 +72,7 @@ void ScalarConverter::convert(const std::string& input)
 			{
 				std::string copy_input(input);
 				float value;
-				copy_input.pop_back();
+				copy_input.erase(copy_input.length() - 1);
 				ss << copy_input;
 				ss >> value;
 				if (ss.fail() || !ss.eof())
