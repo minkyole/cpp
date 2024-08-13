@@ -9,7 +9,7 @@ int main(int argc, char **argv)
     }
     try{
         BitcoinExchange bitcoinExchange;
-        bitcoinExchange.setBitcoinMarketPrice("data.csv");
+        // bitcoinExchange.setBitcoinMarketPrice("data.csv");
         bitcoinExchange.start_the_calculation(argv[1]);
     } catch (const std::exception& e) {
         std::cerr << e.what() << "\n";

@@ -1,0 +1,25 @@
+CPP = c++
+CPPFLAGS = -Wall -Wextra -Werror
+NAME = PmergeMe
+SRCS =  PmergeMe.cpp \
+		main.cpp
+HEADER = Pmerge.hpp
+OBJS = $(SRCS:.cpp=.o)
+
+.PHONY: all clean fclean re
+
+all: $(NAME)
+
+$(NAME): $(OBJS)
+	$(CPP) $(CPPFLAGS) $(OBJS) -o $(NAME)
+
+%.o : %.cpp $(HEADER)
+	$(CPP) $(CPPFLAGS) -c $< -o $@
+
+clean:
+	rm -rf $(OBJS)
+
+fclean: clean
+	rm -rf $(NAME)
+
+re: fclean all
