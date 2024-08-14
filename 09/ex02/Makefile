@@ -1,9 +1,9 @@
 CPP = c++
-CPPFLAGS = -Wall -Wextra -Werror
+CPPFLAGS = -Wall -Wextra -Werror -std=c++98
 NAME = PmergeMe
 SRCS =  PmergeMe.cpp \
 		main.cpp
-HEADER = Pmerge.hpp
+HEADER = PmergeMe.hpp
 OBJS = $(SRCS:.cpp=.o)
 
 .PHONY: all clean fclean re
