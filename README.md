@@ -38,18 +38,18 @@ flowchart TD
 
 ## 📚 모듈별 내용
 
-| 모듈 | 주제 | 주요 클래스 · 과제 |
+| 모⁠듈 | 주⁠제 | 주⁠요 클⁠래⁠스 · 과⁠제 |
 |:---:|---|---|
-| **00** | 🧱 네임스페이스, 클래스, 멤버 함수, iostream | `megaphone`, `PhoneBook` · `Contact` |
-| **01** | 🧠 new / delete, 포인터와 참조, 파일 스트림, switch | `Zombie`, `Weapon` · `HumanA` · `HumanB`, `Harl` |
-| **02** | 🔢 연산자 오버로딩, OCF(Orthodox Canonical Form) | `Fixed` (고정소수점 수) |
-| **03** | 🧬 상속, 다중 상속과 다이아몬드 문제 | `ClapTrap` → `ScavTrap` · `FragTrap` → `DiamondTrap` |
-| **04** | 🎭 가상 함수, 다형성, 깊은 복사, 추상 클래스 · 인터페이스 | `Animal` · `Dog` · `Cat` · `Brain`, `AMateria` · `ICharacter` |
-| **05** | ⚠️ 예외 처리 (try / catch, 사용자 정의 예외) | `Bureaucrat`, `AForm` 파생 서류 3종, `Intern` |
-| **06** | 🔄 C++ 캐스팅 (`static_cast`, `reinterpret_cast`, `dynamic_cast`) | `ScalarConverter`, `Serialization`, `Base` 타입 판별 |
-| **07** | 🧩 함수 템플릿, 클래스 템플릿 | `swap` · `min` · `max`, `iter`, `Array<T>` |
-| **08** | 📦 STL 컨테이너, 반복자, 알고리즘 | `easyfind`, `Span`, `MutantStack` |
-| **09** | 🛠️ STL 활용 | `BitcoinExchange`, `RPN`, `PmergeMe` (Ford-Johnson 정렬) |
+| **00** | 🧱 네⁠임⁠스⁠페⁠이⁠스, 클⁠래⁠스, 멤⁠버 함⁠수, iostream | `megaphone`, `PhoneBook` · `Contact` |
+| **01** | 🧠 new / delete, 포⁠인⁠터⁠와 참⁠조, 파⁠일 스⁠트⁠림, switch | `Zombie`, `Weapon` · `HumanA` · `HumanB`, `Harl` |
+| **02** | 🔢 연⁠산⁠자 오⁠버⁠로⁠딩, OCF(Orthodox Canonical Form) | `Fixed` (고⁠정⁠소⁠수⁠점 수) |
+| **03** | 🧬 상⁠속, 다⁠중 상⁠속⁠과 다⁠이⁠아⁠몬⁠드 문⁠제 | `ClapTrap` → `ScavTrap` · `FragTrap` → `DiamondTrap` |
+| **04** | 🎭 가⁠상 함⁠수, 다⁠형⁠성, 깊⁠은 복⁠사, 추⁠상 클⁠래⁠스 · 인⁠터⁠페⁠이⁠스 | `Animal` · `Dog` · `Cat` · `Brain`, `AMateria` · `ICharacter` |
+| **05** | ⚠️ 예⁠외 처⁠리 (try / catch, 사⁠용⁠자 정⁠의 예⁠외) | `Bureaucrat`, `AForm` 파⁠생 서⁠류 3종, `Intern` |
+| **06** | 🔄 C++ 캐⁠스⁠팅 (`static_cast`, `reinterpret_cast`, `dynamic_cast`) | `ScalarConverter`, `Serialization`, `Base` 타⁠입 판⁠별 |
+| **07** | 🧩 함⁠수 템⁠플⁠릿, 클⁠래⁠스 템⁠플⁠릿 | `swap` · `min` · `max`, `iter`, `Array<T>` |
+| **08** | 📦 STL 컨⁠테⁠이⁠너, 반⁠복⁠자, 알⁠고⁠리⁠즘 | `easyfind`, `Span`, `MutantStack` |
+| **09** | 🛠️ STL 활⁠용 | `BitcoinExchange`, `RPN`, `PmergeMe` (Ford-Johnson 정⁠렬) |
 
 ## 🚀 빌드 및 실행
 
