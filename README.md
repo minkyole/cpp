@@ -9,7 +9,7 @@
 ![STL](https://img.shields.io/badge/STL-5E5E5E?style=for-the-badge)
 ![42 Seoul](https://img.shields.io/badge/42_Seoul-000000?style=for-the-badge&logo=42&logoColor=white)
 
-*Module 00 ~ 09 · 연습 문제 34개*
+*Module 00 ~ 09 · 연습 문제 36개*
 
 </div>
 
