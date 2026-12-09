@@ -24,7 +24,7 @@ C에서 C++로 넘어가며 **클래스, 상속, 다형성, 예외, 캐스팅, �
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     M00[00 클래스 기초] --> M01[01 메모리 · 참조]
     M01 --> M02[02 연산자 오버로딩]
     M02 --> M03[03 상속]
