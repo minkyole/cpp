@@ -1,0 +1,6 @@
+.DS_Store
+.vscode/
+*.o
+*.a
+*.dSYM/
+08/ex00/Ex00
